@@ -1,0 +1,9 @@
+utility\ExcelDataReader.class
+com\Framework\pages\BaseClass.class
+com\Framework\pages\LoginPage.class
+com\Framework\pages\DeleteRecord.class
+utility\Helper.class
+com\Framework\pages\AddUserDetails.class
+com\Framework\TestCases\LoginOrganHRM.class
+utility\BrowserFactory.class
+utility\ConfigDataProvider.class
